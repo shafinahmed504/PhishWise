@@ -16,6 +16,9 @@ export const userValidator={
             "name",
             "email",
             "passwordHash",
+            "role",
+            "emailVerified",
+      
             "createdAt",
             "updatedAt"
         ],
@@ -23,6 +26,9 @@ export const userValidator={
             name:{bsonType:"string"},
             email:{bsonType:"string"},
             passwordHash:{bsonType:"string"},
+            role:{bsonType:"string"},
+            emailVerified:{bsonType:"bool"},
+            image:{bsonType:"string"},
             createdAt:{bsonType:"date"},
             updatedAt:{bsonType:"date"},
         }
