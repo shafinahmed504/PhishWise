@@ -15,6 +15,7 @@ const auth=(...roles:string[])=>{
         const decoded=jwt.verify(token,process.env.JWT_SECRET as string) as JwtPayload
 
         req.user=decoded
+      
         
         if(roles.length && !roles.includes(decoded.role as string)){
             return res.status(500).json({
